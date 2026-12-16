@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Itsmoezurrehman"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1220,100:0F766E&height=220&section=header&text=Moez%20Ur%20Rehman&fontSize=72&fontColor=F1F5F9&animation=fadeIn&fontAlignY=42&desc=Business%20Analysis%20%C2%B7%20Product%20%C2%B7%20Applied%20AI&descSize=24&descAlignY=64" width="100%" alt="Moez Ur Rehman, Business Analysis, Product and Applied AI" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=2DD4BF&background=0B1220&center=true&vCenter=true&width=854&height=64&lines=%3E+business+analyst+moving+into+product.;%3E+I+write+the+spec%2C+then+build+the+AI.;%3E+Kaggle+bronze%3A+Gemma+4+agent+competition.;%3E+MS+CS+%40+FAST-NUCES%2C+Karachi." width="100%" alt="Business analyst moving into product. I write the spec, then build the AI. Kaggle bronze in the Gemma 4 agent competition. MS CS at FAST-NUCES, Karachi." />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=2DD4BF&background=0B1220&center=true&vCenter=true&width=854&height=64&lines=%3E+business+analyst+moving+into+product.;%3E+I+write+the+spec%2C+then+build+the+AI.;%3E+Kaggle+bronze%3A+Gemma+4+agent+competition.;%3E+MS+CS+%40+FAST-NUCES%2C+Karachi." width="100%" alt="Business analyst moving into product management. I write the specifications then build the AI. Kaggle bronze achiever in the Gemma 4 development agent competition. MSCS at FAST-NUCES, Karachi." />
 </p>
 
 <p align="center">
@@ -36,9 +36,9 @@ me = {
 <table>
   <tr><td><b>YEAR</b></td><td>BE in Mechatronics Engineering, SZABIST. Two peer-reviewed papers from undergrad work (1 conference, 1 journal).</td></tr>
   <tr><td><b>2023</b></td><td>Remote data analyst internship with KPMG Australia and a trainee role at ELaB Technologies. Joined Ibex Global as a Business Analyst / QA on client web and mobile products.</td></tr>
-  <tr><td><b>2024</b></td><td>Started a full-time MS in Computer Science at FAST-NUCES, focused on ML and product management.</td></tr>
-  <tr><td><b>2025</b></td><td>Business Analyst trainee on Microsoft Dynamics 365 and Power Platform at Imperium Dynamics.</td></tr>
-  <tr><td><b>2026</b></td><td>Distinctive mention award at MediaEval'26. Built Zabaan AI for a voice agent hackathon. Bronze medal in the Gemma 4 Developer Agent Competition.</td></tr>
+  <tr><td><b>2024</b></td><td>Started a MS in Computer Science at FAST-NUCES, focused on ML and product management.</td></tr>
+  <tr><td><b>2025</b></td><td>Business Analyst on Microsoft Dynamics 365 and Power Platform at Imperium Dynamics.</td></tr>
+  <tr><td><b>2026</b></td><td>Distinctive Mention Award at MediaEval'26. Built Zabaan AI for a voice agent hackathon. Bronze medal in the Gemma 4 Developer Agent Competition.</td></tr>
 </table>
 </details>
 
