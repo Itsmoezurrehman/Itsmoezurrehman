@@ -63,8 +63,8 @@ me = {
 
 <table>
   <tr>
-    <td width="36%" valign="top"><b>MS Computer Science</b><br /><sub>FAST-NUCES, Karachi · 2024 to 2027 (expected)</sub></td>
-    <td valign="top">Full-time. Coursework in deep learning, NLP and product management. Research on LLM coding agents and NLP shared tasks.</td>
+    <td width="36%" valign="top"><b>MS Computer Science</b><br /><sub>FAST-NUCES, Karachi · 2024 to 2027 </sub></td>
+    <td valign="top">Coursework in deep learning, NLP and product management. Research on LLM coding agents and NLP shared tasks.</td>
     <td valign="top">Two papers based on MediaEval in process of publication at CEUR Workshop proceedings.</td>
   </tr>
   <tr>
